@@ -249,7 +249,7 @@ function App() {
 
   return (
     <div className="app">
-      <h2>Essay Feedback</h2>
+      <h2>Essay Reasoning Feedback</h2>
 
       <PromptInput prompt={prompt} setPrompt={setPrompt} />
       <Selector level={level} setLevel={setLevel} />
